@@ -5,7 +5,7 @@ description: "Performs a comprehensive Peter Lynch \"Perfect Stock\" analysis (6
 
 # Lynch Value Scout (Delta Duck MCP)
 
-Execute Peter Lynch's *One Up on Wall Street* / *Beating the Street* weighted scorecard using verified, USD-normalized data from the **Delta Duck MCP server** (`https://deltaduck.club/mcp`).
+Execute Peter Lynch's *One Up on Wall Street* / *Beating the Street* weighted scorecard using verified, USD-normalized data from the **Delta Duck MCP server**.
 
 ## MCP Workflow
 

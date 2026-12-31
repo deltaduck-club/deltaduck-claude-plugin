@@ -5,7 +5,7 @@ description: "Evaluates cheap, unloved, or mispriced stocks on EV/Owner Earnings
 
 # Deep Value Scout — Hated-but-Sound Framework (Delta Duck MCP)
 
-Identify companies that are **cheap on Owner Earnings, cheap for their growth, and hated for a temporary or already-priced-in reason** using the **Delta Duck MCP server** (`https://deltaduck.club/mcp`).
+Identify companies that are **cheap on Owner Earnings, cheap for their growth, and hated for a temporary or already-priced-in reason** using the **Delta Duck MCP server**.
 
 ## MCP Workflow
 

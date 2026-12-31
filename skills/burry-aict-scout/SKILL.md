@@ -5,7 +5,7 @@ description: "Evaluates a stock across Dr. Michael Burry's three independent pil
 
 # Burry AICT Scout — Three-Pillar Audit (Delta Duck MCP)
 
-Execute the three-pillar **Tragic Algebra ⊥ AICT Moat Tier → Multi-Hurdle IV15** framework using verified, USD-normalized data from the **Delta Duck MCP server** (`https://deltaduck.club/mcp`).
+Execute the three-pillar **Tragic Algebra ⊥ AICT Moat Tier → Multi-Hurdle IV15** framework using verified, USD-normalized data from the **Delta Duck MCP server**.
 
 ## MCP Workflow
 

@@ -5,7 +5,7 @@ description: "Scores a stock using Dr. Michael Burry's Scion Asset Management de
 
 # Burry Value Scout — Scion Forensic Framework (Delta Duck MCP)
 
-Execute Dr. Michael Burry's deep-value and special-situations audit using verified, USD-normalized data from the **Delta Duck MCP server** (`https://deltaduck.club/mcp`).
+Execute Dr. Michael Burry's deep-value and special-situations audit using verified, USD-normalized data from the **Delta Duck MCP server**.
 
 ## MCP Workflow
 

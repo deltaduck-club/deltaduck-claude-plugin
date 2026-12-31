@@ -1,6 +1,6 @@
 # Delta Duck Financial Research — Claude Plugin
 
-Global fundamental equity research for Claude powered by the [Delta Duck](https://deltaduck.club) Remote MCP server (`https://deltaduck.club/mcp`).
+Global fundamental equity research for Claude powered by the [Delta Duck](https://deltaduck.club) Remote MCP server.
 
 Analyze 25,000+ global equities with USD-normalized financials, automatic data-quality divergence warnings, paged SEC 10-K/10-Q/20-F sections, paged earnings call transcripts, quantitative screeners, and five structured investor frameworks — with **zero API key or account setup required**.
 
@@ -19,7 +19,7 @@ Analyze 25,000+ global equities with USD-normalized financials, automatic data-q
 | `/filings [TICKER] <TOPIC>` | Primary-source search & paged reading across SEC 10-K/10-Q/20-F sections and earnings call analyst Q&A |
 | `/report <TICKER> [SCOUT]` | Fetch published Delta Duck scout reports and cross-check them against the latest live scorecard data |
 
-## Included Agent Skills
+## Included Skills
 
 Claude automatically activates these skills when you ask for investment research in plain English:
 
@@ -31,7 +31,7 @@ Claude automatically activates these skills when you ask for investment research
 
 ## Remote MCP Tools (Read-Only Financial Data)
 
-Connected automatically via `.mcp.json` (`https://deltaduck.club/mcp`, Streamable HTTP):
+Connected automatically over HTTPS (Streamable HTTP) to the Delta Duck remote MCP service:
 
 - `run_scorecard` — One-call reconciled quantitative scorecard + automatic divergence warnings
 - `search_tickers` — Search global tickers across US, European, Asian, and ADR listings
@@ -55,17 +55,17 @@ Connected automatically via `.mcp.json` (`https://deltaduck.club/mcp`, Streamabl
 
 ## Data Sent to Remote Server & Privacy
 
-This plugin runs **no code on your machine** (no local binaries, no `npx`/`uvx` launchers, no hooks, and no mods). It connects exclusively over HTTPS to Delta Duck's public, read-only remote MCP endpoint (`https://deltaduck.club/mcp`).
+This plugin runs strictly via remote read-only financial data lookups over HTTPS — nothing executes on your computer.
 
-- **What is sent:** Only the read-only parameters you ask Claude to query — ticker symbols, company search keywords, stock-screener filters, SEC filing accession numbers / section names, earnings call fiscal quarters, and scout rubric IDs.
-- **What is NOT sent:** No local files, no source code, no environment variables, and no credentials or API keys (the public `/mcp` endpoint requires no authentication).
-- **Privacy Policy:** https://deltaduck.club/privacy
-- **Terms of Service:** https://deltaduck.club/terms
+- **What is sent:** Only the read-only parameters you ask Claude to query — ticker symbols, company search keywords, stock-screener filters, SEC filing accession numbers / section names, and earnings call fiscal quarters.
+- **What is NOT sent:** No local files, no source code, and no account secrets or API keys (the public endpoint requires no sign-in).
+- [Privacy Policy](https://deltaduck.club/privacy)
+- [Terms of Service](https://deltaduck.club/terms)
 
 ## Links & Policies
 
-- Website: https://deltaduck.club
-- Repository: https://github.com/deltaduck-club/deltaduck-claude-plugin
-- Privacy Policy: https://deltaduck.club/privacy
-- Terms of Service: https://deltaduck.club/terms
+- [Delta Duck Website](https://deltaduck.club)
+- [Source Repository](https://github.com/deltaduck-club/deltaduck-claude-plugin)
+- [Privacy Policy](https://deltaduck.club/privacy)
+- [Terms of Service](https://deltaduck.club/terms)
 - Disclaimer: For informational and educational research purposes only; not investment advice.

@@ -1,6 +1,6 @@
 ---
 description: "Run a global quantitative stock screen across 25,000+ equities using Delta Duck strategies (Buffett Magic Formula, Owner Earnings TTM, AICT IV15 Value Map, Inflection Forensics, Asset Bargains, Turnover Exhaustion, etc.)."
-argument-hint: "[strategy and optional filters, e.g. \"buffett Technology min $1B\" or \"aict_value_map\"]"
+argument-hint: "[strategy and optional filters, e.g. \"buffett Technology min 1B USD\" or \"aict_value_map\"]"
 ---
 
 Run a global quantitative stock screen via the Delta Duck MCP server for: **$ARGUMENTS**

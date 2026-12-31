@@ -5,7 +5,7 @@ description: "Evaluates a public stock using Warren Buffett's investment framewo
 
 # Buffett Business Scout (Delta Duck MCP)
 
-Execute Warren Buffett's "Perfect Business" framework using verified, USD-normalized data from the **Delta Duck MCP server** (`https://deltaduck.club/mcp`).
+Execute Warren Buffett's "Perfect Business" framework using verified, USD-normalized data from the **Delta Duck MCP server**.
 
 ## MCP Workflow
 
