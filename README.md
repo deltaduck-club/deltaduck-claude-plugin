@@ -35,7 +35,7 @@ Research over 25,000 global equities with USD-normalized multi-year financials, 
 - `get_ticker_deep_audits` — Owner Earnings TTM, 10Y DCF, AICT/IV15 sensitivity, DuPont ROE, working capital cycles, ROIC, Piotroski F-Score, and turnover exhaustion
 - `get_ticker_governance` — Executive compensation, institutional holders, Form 4 insider trades, earnings surprises, segment revenue, and SEC risk drift
 - `get_ticker_prices` — Historical USD-normalized daily price history
-- `run_screener` — Multi-strategy global stock screener
+- `run_screener` — Global stock screener with filter expressions on 175+ metrics
 - `search_filings` — Full-text search across SEC filings and earnings call transcripts
 - `get_sec_section` — Paged SEC filing sections (MD&A and Risk Factors)
 - `get_earnings_transcript` — Paged earnings call transcripts including analyst Q&A
