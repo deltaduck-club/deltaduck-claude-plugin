@@ -35,3 +35,9 @@ Execute Warren Buffett's "Perfect Business" framework using verified, USD-normal
    - Category Bonus Factors (2 × 3× = 60): Tailored to Great, Good, or Gruesome.
 4. **Part 3 — Owner Earnings Breakdown & Intrinsic Value Estimate**: Explicit line-by-line Owner Earnings math, capitalized OE value + DCF + IV15 cross-check, and Margin of Safety.
 5. **Part 4 — Qualitative Analysis & Final Verdict**: Two-Minute Story, Moat Assessment, Management/Governance Audit, and verdict (`Great Business at a Fair Price`, `Great Business, Full Price`, `Good Business at a Bargain Price`, `Good Business, Fair/Full Price`, `Fallen Great`, `Gruesome with a Catalyst`, or `Avoid`).
+
+## Required Disclosure
+
+End every report with this notice, verbatim:
+
+> Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them.

@@ -30,3 +30,9 @@ Execute Peter Lynch's *One Up on Wall Street* / *Beating the Street* weighted sc
 3. **Part 2 — Weighted Scorecard (Total / 240 → Lynch Match %)**: 10 Standard factors (1×), 4 Core factors (2×: niche/moat, recurring consumption, buybacks, PEG), 2 Category-Specific Bonus factors (3×).
 4. **Part 3 — Financial Quality, PEG & Working Capital Audit**: 4-year financial trajectory, Forward/Trailing PEG math, DSO/DIO/CCC audit, balance sheet health.
 5. **Part 4 — Two-Minute Lynch Story & Verdict**: Clear thesis, key monitoring triggers, and verdict (`Strong Buy Candidate`, `Worth Monitoring`, `Hold / Fair Value`, or `Avoid`).
+
+## Required Disclosure
+
+End every report with this notice, verbatim:
+
+> Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them.

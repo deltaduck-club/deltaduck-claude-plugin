@@ -4,6 +4,10 @@ Global fundamental equity research for Claude powered by [Delta Duck](https://de
 
 Research over 25,000 global equities with USD-normalized multi-year financials, automatic data-quality divergence warnings, paged SEC 10-K/10-Q/20-F sections, paged earnings call transcripts, quantitative stock screeners, and five structured investor frameworks.
 
+## Important Disclosures
+
+**Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them.** For informational and educational research purposes only.
+
 ## Slash Commands
 
 | Command | Description |
@@ -15,7 +19,7 @@ Research over 25,000 global equities with USD-normalized multi-year financials, 
 | `/burry-aict <TICKER>` | Three-pillar audit: Tragic Algebra (`ΔE`), AI and competitive threat moat tier, and Hybrid `IV15` valuation |
 | `/burry-value <TICKER>` | Deep-value and forensic special-situations audit (NCAV/NTA downside floor, Beneish M-Score, DSO/DIO trends, debt maturity, catalysts) |
 | `/deep-value <TICKER>` | Deep-value valuation review (`EV/Owner Earnings`, growth-adjusted multiples, and selloff root-cause check) |
-| `/screen <STRATEGY>` | Quantitative screens across 25,000+ global equities (Buffett Magic Formula, Owner Earnings TTM, AICT Value Map, Inflection Forensics, Asset Bargains, Turnover Exhaustion) |
+| `/screen <CRITERIA>` | Quantitative screens across 25,000+ global equities on any mix of 130+ metrics |
 | `/filings [TICKER] <TOPIC>` | Search and read SEC 10-K/10-Q/20-F sections and earnings call analyst Q&A |
 | `/report <TICKER> [SCOUT]` | Read published Delta Duck research reports and compare them against current scorecard figures |
 
@@ -35,7 +39,8 @@ Research over 25,000 global equities with USD-normalized multi-year financials, 
 - `get_ticker_deep_audits` — Owner Earnings TTM, 10Y DCF, AICT/IV15 sensitivity, DuPont ROE, working capital cycles, ROIC, Piotroski F-Score, and turnover exhaustion
 - `get_ticker_governance` — Executive compensation, institutional holders, Form 4 insider trades, earnings surprises, segment revenue, and SEC risk drift
 - `get_ticker_prices` — Historical USD-normalized daily price history
-- `run_screener` — Global stock screener with filter expressions on 175+ metrics
+- `run_screener` — Global stock screener with filter expressions on 130+ metrics
+- `get_market_macro` — US Treasury yields, market breadth, daily movers, news, and insider buying
 - `search_filings` — Full-text search across SEC filings and earnings call transcripts
 - `get_sec_section` — Paged SEC filing sections (MD&A and Risk Factors)
 - `get_earnings_transcript` — Paged earnings call transcripts including analyst Q&A
@@ -59,4 +64,4 @@ This plugin sends only the read-only financial query parameters you ask Claude t
 - [Privacy Policy](https://deltaduck.club/privacy)
 - [Terms of Service](https://deltaduck.club/terms)
 
-For informational and educational research purposes only; not investment advice.
+See [Important Disclosures](#important-disclosures).

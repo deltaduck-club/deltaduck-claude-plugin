@@ -15,3 +15,5 @@ Execute the `buffett-business-scout` investment framework for **$ARGUMENTS** usi
    - Part 2: Full Weighted Scorecard (1× Standard, 2× Core, 3× Bonus, Total / 220, Buffett Match %)
    - Part 3: Reconciled Owner Earnings breakdown (including leases, SBC, and `max(0, trade ΔWC)`) and Intrinsic Value vs. current price
    - Part 4: Two-Minute Story, Moat Assessment, Management/Governance Audit, and Final Verdict.
+
+End the report with this notice, verbatim: "Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them."

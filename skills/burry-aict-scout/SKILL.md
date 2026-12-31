@@ -33,3 +33,9 @@ Execute the three-pillar **Tragic Algebra ⊥ AICT Moat Tier → Multi-Hurdle IV
 ## Required Output
 
 Lead with a crisp executive verdict table (TA tier, AICT tier, Current Price vs. IV15 & IV10, Implied 15Y IRR, Valuation Zone), followed by Pillar 1, Pillar 2 (with primary-document quotes), Pillar 3 valuation reconciliation, peer comparison, and key thesis-breakers.
+
+## Required Disclosure
+
+End every report with this notice, verbatim:
+
+> Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them.

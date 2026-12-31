@@ -18,3 +18,9 @@ Identify companies that are **cheap on Owner Earnings, cheap for their growth, a
 2. **Owner Earnings Yield & Growth-Adjusted Multiples**: Compare OE Yield against risk-free hurdle rates; compute Forward and Trailing PEG with explicit growth periods.
 3. **Sentiment & Selloff Diagnosis**: Review drawdown from peak, Anchored VWAP, short interest, institutional ownership, and insider Form 4 buying/selling.
 4. **Temporary vs. Structural Test**: Cite primary-document evidence from MD&A, Risk Factors, and earnings Q&A to decide whether the business is genuinely impaired or irrationally mispriced, ending with a clear verdict.
+
+## Required Disclosure
+
+End every report with this notice, verbatim:
+
+> Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them.

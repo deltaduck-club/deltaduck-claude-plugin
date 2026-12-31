@@ -27,3 +27,9 @@ Execute Dr. Michael Burry's deep-value and special-situations audit using verifi
 ## Required Output
 
 Deliver a structured Scion Deep-Value Scorecard: Downside Asset Cushion, Forensic Red-Flag Audit, Governance & Insider Alignment, Price Suppression & Turnover Exhaustion, Hard Catalyst Map, and Final Verdict.
+
+## Required Disclosure
+
+End every report with this notice, verbatim:
+
+> Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them.

@@ -12,3 +12,5 @@ Execute the `burry-value-scout` Scion deep-value and forensic framework for **$A
    - Use `get_sec_section` (`search` for `"debt"`, `"maturity"`, `"liquidity"`, `"contingencies"`, `"impairment"`, `"restructuring"`) on the latest 10-K/10-Q MD&A and Risk Factors.
    - Use `get_earnings_transcript` (`search` / `offset`) to check management's turnaround plan, capital allocation, and catalyst timeline.
 5. Deliver the complete Scion Deep-Value Scorecard: Downside Asset Cushion (NCAV / Net Cash / NTA / Turnover Exhaustion & AVWAP), Forensic Red Flags (Beneish M, Piotroski F, Altman Z, DSO/DIO bloat, SEC Risk Drift), Governance & Insider Buying, Hard Catalysts, and Final Verdict.
+
+End the report with this notice, verbatim: "Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them."

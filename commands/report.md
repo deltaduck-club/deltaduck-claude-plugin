@@ -12,3 +12,4 @@ Retrieve and review published Delta Duck research for **$ARGUMENTS** using the D
    - The key findings, classification, score, and verdict from the published report(s) (noting publication date / version).
    - A concise **Freshness & Delta Check**: highlight what has changed since the report was published (price move, newer quarterly filing or earnings transcript, new data-quality warnings).
    - Offer to run a fresh `/scout <TICKER> <SCOUT_ID>` if newer financials or transcripts are available.
+5. End with this notice, verbatim: "Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them."

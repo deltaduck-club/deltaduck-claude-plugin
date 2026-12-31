@@ -15,3 +15,5 @@ Execute the `burry-aict-scout` three-pillar investment framework for **$ARGUMENT
    - Pillar 1: Tragic Algebra (`ΔE` earnings retention ratio, SBC dilution offset, `TT` / `NEAR-TT` / `NOT-TT`)
    - Pillar 2: Independent AICT Moat Tier (`FORTRESS | CASTLE | CHAPEL | STONE | WOOD`) — explain explicitly whether you confirm or override the baseline quantitative tier based on primary-document evidence
    - Pillar 3: Multi-Hurdle Valuation (`IV10`, `IV15`, `IV18`, implied 15Y IRR, `P/IV15`, excess debt & commitments, and No-Growth floor) with clear Final Verdict.
+
+End the report with this notice, verbatim: "Delta Duck's ratings, verdicts and reports are the same for every user and are not personal investment advice. Delta Duck is not paid by any company or third party to promote the securities it covers. Its operator may hold positions in them."

@@ -1,7 +1,7 @@
 {
   "name": "deltaduck-financial-research",
-  "version": "1.0.6",
-  "description": "Global USD-normalized fundamental equity research across 25,000+ stocks: reconciled scorecards, Buffett/Lynch/Burry/AICT investment frameworks, SEC filings, and earnings transcripts.",
+  "version": "1.0.7",
+  "description": "Global USD-normalized fundamental equity research across 25,000+ stocks: reconciled scorecards, Buffett/Lynch/Burry/AICT investment frameworks, SEC filings, and earnings transcripts. Not personal investment advice. Delta Duck is not paid to promote the securities it covers; its operator may hold positions in them.",
   "author": {
     "name": "Delta Duck",
     "url": "https://deltaduck.club"
