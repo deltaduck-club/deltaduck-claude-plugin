@@ -1,6 +1,6 @@
 ---
-description: Run any Delta Duck investment scout rubric (curated, future, community, or shared link) on a ticker — dynamically discovers live rubrics via list_scouts and get_scout_rubric.
-argument-hint: <TICKER> [SCOUT_ID | community:<owner>:<slug> | share:<id>] (or omit args to browse all scouts)
+description: "Run any Delta Duck investment scout rubric (curated, future, community, or shared link) on a ticker — dynamically discovers live rubrics via list_scouts and get_scout_rubric."
+argument-hint: "<TICKER> [SCOUT_ID | community:<owner>:<slug> | share:<id>] (or omit args to browse all scouts)"
 ---
 
 Run a dynamic Delta Duck scout analysis for **$ARGUMENTS** using the Delta Duck MCP server:

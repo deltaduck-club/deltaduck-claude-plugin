@@ -1,6 +1,6 @@
 ---
-description: Run Dr. Michael Burry's Three-Pillar Audit (Tragic Algebra ΔE ⊥ AI & Competitive Threat moat spectrum → Hybrid IV15 valuation).
-argument-hint: <TICKER> (e.g. ADBE, UBER, MHA.L, GOOGL)
+description: "Run Dr. Michael Burry's Three-Pillar Audit (Tragic Algebra ΔE ⊥ AI & Competitive Threat moat spectrum → Hybrid IV15 valuation)."
+argument-hint: "<TICKER> (e.g. ADBE, UBER, MHA.L, GOOGL)"
 ---
 
 Execute the `burry-aict-scout` three-pillar investment framework for **$ARGUMENTS** using the Delta Duck MCP server:

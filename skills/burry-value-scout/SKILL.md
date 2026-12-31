@@ -1,6 +1,6 @@
 ---
 name: burry-value-scout
-description: Scores a stock using Dr. Michael Burry's Scion Asset Management deep-value, distressed, and special-situations framework (asymmetric NCAV/NTA downside floor, forensic accounting red flags, debt maturity walls, turnover exhaustion, governance, and hard catalysts) powered by the Delta Duck MCP server. Use when analyzing beaten-down, distressed, or special-situation value stocks.
+description: "Scores a stock using Dr. Michael Burry's Scion Asset Management deep-value, distressed, and special-situations framework (asymmetric NCAV/NTA downside floor, forensic accounting red flags, debt maturity walls, turnover exhaustion, governance, and hard catalysts) powered by the Delta Duck MCP server. Use when analyzing beaten-down, distressed, or special-situation value stocks."
 ---
 
 # Burry Value Scout — Scion Forensic Framework (Delta Duck MCP)

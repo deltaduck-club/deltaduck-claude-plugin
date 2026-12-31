@@ -1,6 +1,6 @@
 ---
 name: deep-value-scout
-description: Evaluates cheap, unloved, or mispriced stocks on EV/Owner Earnings, Owner Earnings Yield, growth-adjusted multiples (PEG), and whether market hatred is temporary/irrational vs. structural impairment, powered by the Delta Duck MCP server. Use when hunting deep-value bargains or diagnosing a sharp selloff.
+description: "Evaluates cheap, unloved, or mispriced stocks on EV/Owner Earnings, Owner Earnings Yield, growth-adjusted multiples (PEG), and whether market hatred is temporary/irrational vs. structural impairment, powered by the Delta Duck MCP server. Use when hunting deep-value bargains or diagnosing a sharp selloff."
 ---
 
 # Deep Value Scout — Hated-but-Sound Framework (Delta Duck MCP)

@@ -1,6 +1,6 @@
 ---
-description: Run a full Warren Buffett "Perfect Business" weighted scorecard (Great / Good / Gruesome classification, RONTA, Owner Earnings, moat durability, intrinsic value).
-argument-hint: <TICKER> (e.g. AAPL, TSM, COST, UBER)
+description: "Run a full Warren Buffett \"Perfect Business\" weighted scorecard (Great / Good / Gruesome classification, RONTA, Owner Earnings, moat durability, intrinsic value)."
+argument-hint: "<TICKER> (e.g. AAPL, TSM, COST, UBER)"
 ---
 
 Execute the `buffett-business-scout` investment framework for **$ARGUMENTS** using the Delta Duck MCP server:

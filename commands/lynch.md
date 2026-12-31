@@ -1,6 +1,6 @@
 ---
-description: Run a full Peter Lynch "Perfect Stock" weighted scorecard (6 growth categories, Forward/Trailing PEG, working capital & inventory audit, scuttlebutt).
-argument-hint: <TICKER> (e.g. MELI, LULU, DECK, COST)
+description: "Run a full Peter Lynch \"Perfect Stock\" weighted scorecard (6 growth categories, Forward/Trailing PEG, working capital & inventory audit, scuttlebutt)."
+argument-hint: "<TICKER> (e.g. MELI, LULU, DECK, COST)"
 ---
 
 Execute the `lynch-value-scout` investment framework for **$ARGUMENTS** using the Delta Duck MCP server:

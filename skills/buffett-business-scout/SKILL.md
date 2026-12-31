@@ -1,6 +1,6 @@
 ---
 name: buffett-business-scout
-description: Evaluates a public stock using Warren Buffett's investment framework (Great / Good / Gruesome classification, RONTA, Owner Earnings, moat durability, capital allocation, and intrinsic value) powered by the Delta Duck MCP server. Use whenever a user asks for a Warren Buffett analysis, moat audit, Owner Earnings valuation, or quality compounder scorecard on a stock.
+description: "Evaluates a public stock using Warren Buffett's investment framework (Great / Good / Gruesome classification, RONTA, Owner Earnings, moat durability, capital allocation, and intrinsic value) powered by the Delta Duck MCP server. Use whenever a user asks for a Warren Buffett analysis, moat audit, Owner Earnings valuation, or quality compounder scorecard on a stock."
 ---
 
 # Buffett Business Scout (Delta Duck MCP)

@@ -1,6 +1,6 @@
 ---
 name: burry-aict-scout
-description: Evaluates a stock across Dr. Michael Burry's three independent pillars — Tragic Algebra (ΔE earnings retention & TT/NEAR-TT/NOT-TT), AI & Competitive Threat (AICT) moat spectrum (Fortress, Castle, Chapel, Stone, Wood), and Multi-Hurdle IV15 valuation — powered by the Delta Duck MCP server. Use when analyzing AI disruption risk, SBC dilution, or 15%-hurdle intrinsic value.
+description: "Evaluates a stock across Dr. Michael Burry's three independent pillars — Tragic Algebra (ΔE earnings retention & TT/NEAR-TT/NOT-TT), AI & Competitive Threat (AICT) moat spectrum (Fortress, Castle, Chapel, Stone, Wood), and Multi-Hurdle IV15 valuation — powered by the Delta Duck MCP server. Use when analyzing AI disruption risk, SBC dilution, or 15%-hurdle intrinsic value."
 ---
 
 # Burry AICT Scout — Three-Pillar Audit (Delta Duck MCP)

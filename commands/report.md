@@ -1,6 +1,6 @@
 ---
-description: Fetch published Delta Duck scout research report(s) for a ticker and optionally cross-check them against the latest live scorecard data.
-argument-hint: <TICKER> [SCOUT_ID] (e.g. "NVDA", "TSM buffett", "ADBE aict")
+description: "Fetch published Delta Duck scout research report(s) for a ticker and optionally cross-check them against the latest live scorecard data."
+argument-hint: "<TICKER> [SCOUT_ID] (e.g. \"NVDA\", \"TSM buffett\", \"ADBE aict\")"
 ---
 
 Retrieve and review published Delta Duck research for **$ARGUMENTS** using the Delta Duck MCP server:

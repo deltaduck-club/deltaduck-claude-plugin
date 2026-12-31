@@ -1,6 +1,6 @@
 ---
-description: Search and read primary-source SEC 10-K/10-Q/20-F sections and earnings call transcripts (including analyst Q&A) with keyword jump and paging.
-argument-hint: [TICKER] <TOPIC or QUESTION> (e.g. "ADBE ARR guidance", "TSM overseas fab margin", "tariff supply chain")
+description: "Search and read primary-source SEC 10-K/10-Q/20-F sections and earnings call transcripts (including analyst Q&A) with keyword jump and paging."
+argument-hint: "[TICKER] <TOPIC or QUESTION> (e.g. \"ADBE ARR guidance\", \"TSM overseas fab margin\")"
 ---
 
 Perform primary-source document research for **$ARGUMENTS** using the Delta Duck MCP server:

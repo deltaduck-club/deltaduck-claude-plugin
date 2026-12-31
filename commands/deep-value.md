@@ -1,6 +1,6 @@
 ---
-description: Run a Hated-but-Sound Deep Value screen (EV/Owner Earnings, growth-adjusted valuation, and selloff root-cause check).
-argument-hint: <TICKER> (e.g. ADBE, UBER, LULU)
+description: "Run a Hated-but-Sound Deep Value screen (EV/Owner Earnings, growth-adjusted valuation, and selloff root-cause check)."
+argument-hint: "<TICKER> (e.g. ADBE, UBER, LULU)"
 ---
 
 Execute the `deep-value-scout` framework for **$ARGUMENTS** using the Delta Duck MCP server:

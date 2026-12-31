@@ -1,6 +1,6 @@
 ---
-description: Run Dr. Michael Burry's Scion Deep-Value & Forensic Special-Situations audit (NCAV/NTA downside floor, Beneish M-Score, DSO/DIO bloat, debt maturity, catalysts).
-argument-hint: <TICKER> (e.g. INTC, LULU, UNH)
+description: "Run Dr. Michael Burry's Scion Deep-Value & Forensic Special-Situations audit (NCAV/NTA downside floor, Beneish M-Score, DSO/DIO bloat, debt maturity, catalysts)."
+argument-hint: "<TICKER> (e.g. INTC, LULU, UNH)"
 ---
 
 Execute the `burry-value-scout` Scion deep-value and forensic framework for **$ARGUMENTS** using the Delta Duck MCP server:

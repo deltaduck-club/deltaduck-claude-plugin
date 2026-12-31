@@ -1,6 +1,6 @@
 ---
 name: lynch-value-scout
-description: Performs a comprehensive Peter Lynch "Perfect Stock" analysis (6 growth categories, boredom factor, Forward & Trailing PEG, inventory/receivables bloat audit, and scuttlebutt) powered by the Delta Duck MCP server. Use when asked for a Peter Lynch analysis, GARP evaluation, or PEG/growth classification on a stock.
+description: "Performs a comprehensive Peter Lynch \"Perfect Stock\" analysis (6 growth categories, boredom factor, Forward & Trailing PEG, inventory/receivables bloat audit, and scuttlebutt) powered by the Delta Duck MCP server. Use when asked for a Peter Lynch analysis, GARP evaluation, or PEG/growth classification on a stock."
 ---
 
 # Lynch Value Scout (Delta Duck MCP)

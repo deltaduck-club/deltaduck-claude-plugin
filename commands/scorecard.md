@@ -1,6 +1,6 @@
 ---
-description: Run a one-call reconciled quantitative equity scorecard with data-quality warnings, Owner Earnings/DCF/IV15 reconciliation, 5-year trajectory, and top peers.
-argument-hint: <TICKER> (e.g. AAPL, UBER, TSM, MHA.L)
+description: "Run a one-call reconciled quantitative equity scorecard with data-quality warnings, Owner Earnings/DCF/IV15 reconciliation, 5-year trajectory, and top peers."
+argument-hint: "<TICKER> (e.g. AAPL, UBER, TSM, MHA.L)"
 ---
 
 Run a concise, high-rigor quantitative scorecard for **$ARGUMENTS** using the Delta Duck MCP server:

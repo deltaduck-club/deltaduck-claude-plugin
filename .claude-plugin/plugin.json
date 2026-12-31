@@ -1,6 +1,5 @@
 {
   "name": "deltaduck-financial-research",
-  "displayName": "Delta Duck Financial Research",
   "version": "1.0.0",
   "description": "Global USD-normalized fundamental equity research across 25,000+ stocks: reconciled scorecards, Buffett/Lynch/Burry/AICT investment frameworks, SEC filings, and earnings transcripts.",
   "author": {
@@ -9,11 +8,9 @@
   },
   "homepage": "https://deltaduck.club",
   "repository": "https://github.com/deltaduck-club/deltaduck-claude-plugin",
-  "documentationUrl": "https://github.com/deltaduck-club/deltaduck-claude-plugin#readme",
   "privacyPolicyUrl": "https://deltaduck.club/privacy",
-  "termsOfServiceUrl": "https://deltaduck.club/terms",
   "license": "MIT",
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "finance",
     "investing",
