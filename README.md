@@ -1,71 +1,62 @@
-# Delta Duck Financial Research — Claude Plugin
+# Delta Duck Financial Research
 
-Global fundamental equity research for Claude powered by the [Delta Duck](https://deltaduck.club) Remote MCP server.
+Global fundamental equity research for Claude powered by [Delta Duck](https://deltaduck.club).
 
-Analyze 25,000+ global equities with USD-normalized financials, automatic data-quality divergence warnings, paged SEC 10-K/10-Q/20-F sections, paged earnings call transcripts, quantitative screeners, and five structured investor frameworks — completely free and open, with no sign-up required.
+Research over 25,000 global equities with USD-normalized multi-year financials, automatic data-quality divergence warnings, paged SEC 10-K/10-Q/20-F sections, paged earnings call transcripts, quantitative stock screeners, and five structured investor frameworks.
 
-## Included Slash Commands
+## Slash Commands
 
-| Command | Purpose |
+| Command | Description |
 | --- | --- |
-| `/scorecard <TICKER>` | One-call reconciled quantitative scorecard with automatic data-quality warnings, Owner Earnings / DCF / IV15 reconciliation, 5-year trajectory, and top peers |
-| `/scout <TICKER> [FRAMEWORK]` | Pick and run one of the 5 bundled investment frameworks (`buffett`, `lynch`, `burry-aict`, `burry-value`, `deep-value`) on a ticker |
-| `/buffett <TICKER>` | Full Warren Buffett "Perfect Business" scorecard (Great / Good / Gruesome classification, RONTA, Owner Earnings, moat durability, intrinsic value) |
-| `/lynch <TICKER>` | Full Peter Lynch "Perfect Stock" scorecard (6 growth categories, Forward/Trailing PEG, working capital & inventory audit, scuttlebutt) |
-| `/burry-aict <TICKER>` | Dr. Michael Burry Three-Pillar Audit (Tragic Algebra `ΔE` ⊥ AI & Competitive Threat moat spectrum → Hybrid `IV15` valuation) |
-| `/burry-value <TICKER>` | Scion deep-value & forensic special-situations audit (NCAV/NTA downside floor, Beneish M-Score, DSO/DIO bloat, debt maturity, hard catalysts) |
-| `/deep-value <TICKER>` | Hated-but-sound deep-value screen (`EV/Owner Earnings`, growth-adjusted valuation, selloff root-cause check) |
-| `/screen <STRATEGY>` | Run quantitative screens across 25,000+ global equities (Buffett Magic Formula, Owner Earnings TTM, AICT Value Map, Inflection Forensics, Asset Bargains, Share Turnover Exhaustion, etc.) |
-| `/filings [TICKER] <TOPIC>` | Primary-source search & paged reading across SEC 10-K/10-Q/20-F sections and earnings call analyst Q&A |
-| `/report <TICKER> [SCOUT]` | Fetch published Delta Duck scout reports and cross-check them against the latest live scorecard data |
+| `/scorecard <TICKER>` | Reconciled quantitative scorecard with data-quality warnings, Owner Earnings, DCF, IV15, 5-year history, and peers |
+| `/scout <TICKER> [FRAMEWORK]` | Choose among the five included frameworks (`buffett`, `lynch`, `burry-aict`, `burry-value`, `deep-value`) for a ticker |
+| `/buffett <TICKER>` | Warren Buffett business scorecard (Great, Good, or Gruesome classification, RONTA, Owner Earnings, moat durability, intrinsic value) |
+| `/lynch <TICKER>` | Peter Lynch stock scorecard (six growth categories, Forward and Trailing PEG, working capital and inventory review) |
+| `/burry-aict <TICKER>` | Three-pillar audit: Tragic Algebra (`ΔE`), AI and competitive threat moat tier, and Hybrid `IV15` valuation |
+| `/burry-value <TICKER>` | Deep-value and forensic special-situations audit (NCAV/NTA downside floor, Beneish M-Score, DSO/DIO trends, debt maturity, catalysts) |
+| `/deep-value <TICKER>` | Deep-value valuation review (`EV/Owner Earnings`, growth-adjusted multiples, and selloff root-cause check) |
+| `/screen <STRATEGY>` | Quantitative screens across 25,000+ global equities (Buffett Magic Formula, Owner Earnings TTM, AICT Value Map, Inflection Forensics, Asset Bargains, Turnover Exhaustion) |
+| `/filings [TICKER] <TOPIC>` | Search and read SEC 10-K/10-Q/20-F sections and earnings call analyst Q&A |
+| `/report <TICKER> [SCOUT]` | Read published Delta Duck research reports and compare them against current scorecard figures |
 
-## Included Skills
-
-Claude automatically activates these skills when you ask for investment research in plain English:
+## Included Frameworks
 
 - `buffett-business-scout` — Warren Buffett Great/Good/Gruesome framework
-- `lynch-value-scout` — Peter Lynch GARP & scuttlebutt framework
-- `burry-aict-scout` — Three-pillar Tragic Algebra + AICT + IV15 framework
-- `burry-value-scout` — Scion deep-value & forensic accounting framework
-- `deep-value-scout` — Cheap, unloved, mispriced business framework
+- `lynch-value-scout` — Peter Lynch GARP and scuttlebutt framework
+- `burry-aict-scout` — Three-pillar Tragic Algebra, AICT moat spectrum, and IV15 framework
+- `burry-value-scout` — Deep-value and forensic accounting framework
+- `deep-value-scout` — Cheap, unloved, mispriced business valuation framework
 
-## Remote MCP Tools (Read-Only Financial Data)
+## Read-Only Financial Data Tools
 
-Connected automatically over HTTPS (Streamable HTTP) to the Delta Duck remote MCP service:
+- `run_scorecard` — Reconciled quantitative scorecard with divergence warnings
+- `search_tickers` — Ticker lookup across US, European, Asian, and ADR exchanges
+- `get_ticker_financials` — USD-normalized multi-year and quarterly financial statements
+- `get_ticker_deep_audits` — Owner Earnings TTM, 10Y DCF, AICT/IV15 sensitivity, DuPont ROE, working capital cycles, ROIC, Piotroski F-Score, and turnover exhaustion
+- `get_ticker_governance` — Executive compensation, institutional holders, Form 4 insider trades, earnings surprises, segment revenue, and SEC risk drift
+- `get_ticker_prices` — Historical USD-normalized daily price history
+- `run_screener` — Multi-strategy global stock screener
+- `search_filings` — Full-text search across SEC filings and earnings call transcripts
+- `get_sec_section` — Paged SEC filing sections (MD&A and Risk Factors)
+- `get_earnings_transcript` — Paged earnings call transcripts including analyst Q&A
+- `get_published_scout_report` — Published Delta Duck equity research reports
 
-- `run_scorecard` — One-call reconciled quantitative scorecard + automatic divergence warnings
-- `search_tickers` — Search global tickers across US, European, Asian, and ADR listings
-- `get_ticker_financials` — Full USD-normalized multi-year & quarterly financial statements
-- `get_ticker_deep_audits` — Owner Earnings TTM, 10Y DCF, AICT/IV15 sensitivity, DuPont ROE, Working Capital cycles, Capital Allocation ROIC, Piotroski F-Score, Turnover Exhaustion
-- `get_ticker_governance` — Executive compensation, institutional holders, Form 4 insider trades, earnings surprises, segment revenue breakdown, SEC Risk Factor drift
-- `get_ticker_prices` — Historical USD-normalized daily OHLCV prices
-- `run_screener` — Quantitative multi-strategy global stock screener
-- `search_filings` — Full-text BM25 search across SEC filings and earnings call transcripts
-- `get_sec_section` — Paged SEC filing sections (10-K/10-Q/20-F MD&A & Risk Factors) with `search` jump and `offset` continuation
-- `get_earnings_transcript` — Paged earnings call transcripts with `search` jump and `offset` continuation for analyst Q&A
-- `get_published_scout_report` — Read published Delta Duck equity research reports for a ticker
+## Example Questions
 
-## Example Prompts
+- "Analyze UBER with `/scorecard UBER` and explain why Dual-Gate OE differs from FY25 DCF Base CF."
+- "Evaluate TSMC's moat, CapEx intensity, and valuation using `/buffett TSM`."
+- "Compare the five frameworks for MELI using `/scout MELI`."
+- "Review Adobe's latest earnings call Q&A on AI monetization using `/filings ADBE ARR guidance`."
+- "Find high-RONTA global compounders with low EV/Owner Earnings using `/screen`."
 
-- *"Run `/scorecard UBER` and explain why Dual-Gate OE differs from FY25 DCF Base CF."*
-- *"Use `/buffett TSM` to evaluate TSMC's moat, CapEx intensity, and valuation."*
-- *"Run `/scout MELI` to compare the 5 bundled frameworks and run the best fit."*
-- *"Run `/filings ADBE ARR guidance` to pull the Q4 earnings call Q&A on AI monetization."*
-- *"Use `/screen` to find high-RONTA global compounders with low EV/SBC-Adjusted Owner Earnings."*
+## Data Sent to Delta Duck
 
-## Data Sent to Remote Server & Privacy
+This plugin sends only the read-only financial query parameters you ask Claude to look up — ticker symbols, company search terms, stock-screener filters, SEC filing accession numbers or section names, and earnings call fiscal quarters — to Delta Duck's public, read-only financial data service. No local files or personal account data are sent.
 
-This plugin connects strictly to Delta Duck's public, read-only financial data service over HTTPS.
+## Policies & Links
 
-- **What is sent:** Only the read-only query parameters you ask Claude to look up — ticker symbols, company search terms, stock-screener filters, SEC filing accession numbers / section names, and earnings call fiscal quarters.
-- **What is NOT sent:** No local files, no source code, and no personal or account information (no sign-in required).
+- [Delta Duck](https://deltaduck.club)
 - [Privacy Policy](https://deltaduck.club/privacy)
 - [Terms of Service](https://deltaduck.club/terms)
 
-## Links & Policies
-
-- [Delta Duck Website](https://deltaduck.club)
-- [Source Repository](https://github.com/deltaduck-club/deltaduck-claude-plugin)
-- [Privacy Policy](https://deltaduck.club/privacy)
-- [Terms of Service](https://deltaduck.club/terms)
-- Disclaimer: For informational and educational research purposes only; not investment advice.
+For informational and educational research purposes only; not investment advice.
