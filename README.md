@@ -2,7 +2,7 @@
 
 Global fundamental equity research for Claude powered by the [Delta Duck](https://deltaduck.club) Remote MCP server.
 
-Analyze 25,000+ global equities with USD-normalized financials, automatic data-quality divergence warnings, paged SEC 10-K/10-Q/20-F sections, paged earnings call transcripts, quantitative screeners, and five structured investor frameworks — with **zero API key or account setup required**.
+Analyze 25,000+ global equities with USD-normalized financials, automatic data-quality divergence warnings, paged SEC 10-K/10-Q/20-F sections, paged earnings call transcripts, quantitative screeners, and five structured investor frameworks — completely free and open, with no sign-up required.
 
 ## Included Slash Commands
 
@@ -55,10 +55,10 @@ Connected automatically over HTTPS (Streamable HTTP) to the Delta Duck remote MC
 
 ## Data Sent to Remote Server & Privacy
 
-This plugin runs strictly via remote read-only financial data lookups over HTTPS — nothing executes on your computer.
+This plugin connects strictly to Delta Duck's public, read-only financial data service over HTTPS.
 
-- **What is sent:** Only the read-only parameters you ask Claude to query — ticker symbols, company search keywords, stock-screener filters, SEC filing accession numbers / section names, and earnings call fiscal quarters.
-- **What is NOT sent:** No local files, no source code, and no account secrets or API keys (the public endpoint requires no sign-in).
+- **What is sent:** Only the read-only query parameters you ask Claude to look up — ticker symbols, company search terms, stock-screener filters, SEC filing accession numbers / section names, and earnings call fiscal quarters.
+- **What is NOT sent:** No local files, no source code, and no personal or account information (no sign-in required).
 - [Privacy Policy](https://deltaduck.club/privacy)
 - [Terms of Service](https://deltaduck.club/terms)
 
