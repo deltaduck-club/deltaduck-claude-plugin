@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deltaduck": {
+      "type": "http",
+      "url": "https://deltaduck.club/mcp"
+    }
+  }
+}
