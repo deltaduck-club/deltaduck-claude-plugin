@@ -7,7 +7,7 @@ Execute the `burry-value-scout` Scion deep-value and forensic framework for **$A
 
 1. Resolve the ticker with `search_tickers` if needed.
 2. Call `run_scorecard`, `get_ticker_deep_audits`, `get_ticker_governance`, `get_ticker_financials`, and `get_ticker_prices`.
-3. Call `get_scout_rubric` with `skill_id: "burry"` to load the Scion weighted scorecard. Ignore any local DuckDB CLI instructions — use Delta Duck MCP tools exclusively.
+3. Follow the bundled `burry-value-scout` skill in this plugin for the complete Scion deep-value and forensic framework.
 4. Perform deep forensic checks on primary documents:
    - Use `get_sec_section` (`search` for `"debt"`, `"maturity"`, `"liquidity"`, `"contingencies"`, `"impairment"`, `"restructuring"`) on the latest 10-K/10-Q MD&A and Risk Factors.
    - Use `get_earnings_transcript` (`search` / `offset`) to check management's turnaround plan, capital allocation, and catalyst timeline.

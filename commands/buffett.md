@@ -7,7 +7,7 @@ Execute the `buffett-business-scout` investment framework for **$ARGUMENTS** usi
 
 1. Resolve the ticker with `search_tickers` if needed.
 2. Call `run_scorecard`, `get_ticker_deep_audits`, `get_ticker_governance`, and `get_ticker_financials`.
-3. Call `get_scout_rubric` with `skill_id: "buffett"` to load the full weighted scoring rubric. Ignore any local DuckDB CLI instructions in the rubric — use the Delta Duck MCP tools exclusively.
+3. Follow the bundled `buffett-business-scout` skill in this plugin for all scoring weights, disqualifiers, and formulas.
 4. Audit primary documents using `get_sec_section` (with `search` for `"Liquidity and Capital Resources"`, `"Competition"`, `"Acquisitions"`, or `"Risk Factors"`, and `offset` as needed) and `get_earnings_transcript` (with `search` or `offset` to read analyst Q&A on capital allocation and moat durability).
 5. Deliver the complete Buffett Business Scorecard:
    - Part 0: Great / Good / Gruesome classification (CapEx % of EBIT + ROIC − WACC spread)

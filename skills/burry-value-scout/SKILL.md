@@ -12,7 +12,6 @@ Execute Dr. Michael Burry's deep-value and special-situations audit using verifi
 1. **Pull Reconciled Forensics & Downside Floor**:
    - Resolve ticker via `search_tickers` if needed.
    - Call `run_scorecard`, `get_ticker_deep_audits`, `get_ticker_governance`, `get_ticker_financials`, and `get_ticker_prices`.
-   - Call `get_scout_rubric` (`skill_id: "burry"`) for detailed factor weights (ignore local CLI instructions; use Delta Duck MCP tools).
 
 2. **Forensic Footnote & Catalyst Audit**:
    - Call `get_sec_section` with `search` (`"debt"`, `"maturity"`, `"covenant"`, `"liquidity"`, `"impairment"`, `"contingencies"`, `"restructuring"`) and `offset` on the latest 10-K/10-Q/20-F.

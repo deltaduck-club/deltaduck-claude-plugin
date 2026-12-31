@@ -10,8 +10,7 @@ Identify companies that are **cheap on Owner Earnings, cheap for their growth, a
 ## MCP Workflow
 
 1. Call `search_tickers` if needed, then `run_scorecard`, `get_ticker_deep_audits`, `get_ticker_governance`, and `get_ticker_financials`.
-2. Call `get_scout_rubric` (`skill_id: "deepvalue"`) for complete scoring bands (ignore local CLI instructions).
-3. Audit the cause of the selloff with `get_sec_section` (`search` / `offset`) and `get_earnings_transcript` (`search` / `offset`).
+2. Audit the cause of the selloff with `get_sec_section` (`search` / `offset`) and `get_earnings_transcript` (`search` / `offset`).
 
 ## Core Evaluation
 

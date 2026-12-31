@@ -7,7 +7,7 @@ Execute the `burry-aict-scout` three-pillar investment framework for **$ARGUMENT
 
 1. Resolve the ticker with `search_tickers` if needed.
 2. Call `run_scorecard`, `get_ticker_deep_audits` (includes Tragic Algebra `ΔE`, AICT tier sensitivity matrix, Capital Allocation ROIC, Working Capital, and IV15 inputs), `get_ticker_governance`, and `get_ticker_financials`.
-3. Call `get_scout_rubric` with `skill_id: "aict"` to load the full three-pillar methodology. Ignore any local DuckDB/Python script commands — use Delta Duck MCP outputs and show explicit arithmetic.
+3. Follow the bundled `burry-aict-scout` skill in this plugin for the full three-pillar methodology and show explicit arithmetic from Delta Duck MCP outputs.
 4. Audit AI and competitive threats in primary documents:
    - Use `get_sec_section` (`search="AI"`, `"competition"`, `"pricing"`, `"acquisitions"`, or `"Liquidity"`) on the latest 10-K/10-Q/20-F MD&A and Risk Factors.
    - Use `get_earnings_transcript` (`search` / `offset`) to read analyst Q&A on AI monetization, seat/usage pressure, pricing power, and reinvestment needs.

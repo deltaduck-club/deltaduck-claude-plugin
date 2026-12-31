@@ -12,7 +12,6 @@ Execute Peter Lynch's *One Up on Wall Street* / *Beating the Street* weighted sc
 1. **Quantitative Baseline**:
    - Resolve ticker via `search_tickers` if needed.
    - Call `run_scorecard`, `get_ticker_deep_audits`, `get_ticker_governance`, and `get_ticker_financials`.
-   - Optionally call `get_scout_rubric` (`skill_id: "lynch"`) for full factor descriptions (ignore local CLI instructions; use Delta Duck MCP tools).
 
 2. **Primary Documents & Scuttlebutt**:
    - Call `get_sec_section` (`search` / `offset`) on the latest 10-K/10-Q/20-F MD&A and Risk Factors to check product demand, inventory buildup, receivable composition, and FX exposure.

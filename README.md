@@ -9,7 +9,7 @@ Analyze 25,000+ global equities with USD-normalized financials, automatic data-q
 | Command | Purpose |
 | --- | --- |
 | `/scorecard <TICKER>` | One-call reconciled quantitative scorecard with automatic data-quality warnings, Owner Earnings / DCF / IV15 reconciliation, 5-year trajectory, and top peers |
-| `/scout <TICKER> [SCOUT_ID]` | Universal runner for **any** Delta Duck scout — future curated scouts, community scouts (`community:<owner>:<slug>`), or shared scout links (`share:<id>`) — discovered live via `list_scouts` + `get_scout_rubric` |
+| `/scout <TICKER> [FRAMEWORK \| SCOUT_ID]` | Run one of the 5 bundled frameworks immediately, or browse/inspect other Delta Duck & community rubrics via `list_scouts` + `get_scout_rubric` (shown verbatim for your approval before saving to `skills/` or following) |
 | `/buffett <TICKER>` | Full Warren Buffett "Perfect Business" scorecard (Great / Good / Gruesome classification, RONTA, Owner Earnings, moat durability, intrinsic value) |
 | `/lynch <TICKER>` | Full Peter Lynch "Perfect Stock" scorecard (6 growth categories, Forward/Trailing PEG, working capital & inventory audit, scuttlebutt) |
 | `/burry-aict <TICKER>` | Dr. Michael Burry Three-Pillar Audit (Tragic Algebra `ΔE` ⊥ AI & Competitive Threat moat spectrum → Hybrid `IV15` valuation) |
@@ -43,13 +43,13 @@ Connected automatically via `.mcp.json` (`https://deltaduck.club/mcp`, Streamabl
 - `search_filings` — Full-text BM25 search across SEC filings and earnings call transcripts
 - `get_sec_section` — Paged SEC filing sections (10-K/10-Q/20-F MD&A & Risk Factors) with `search` jump and `offset` continuation
 - `get_earnings_transcript` — Paged earnings call transcripts with `search` jump and `offset` continuation for analyst Q&A
-- `list_scouts` / `get_scout_rubric` / `get_published_scout_report` — Access full Delta Duck rubrics and published research reports
+- `list_scouts` / `get_scout_rubric` / `get_published_scout_report` — Browse available rubrics (remote/community rubrics are always displayed verbatim for user inspection and explicit approval before saving to `skills/` or following) and read published Delta Duck reports
 
 ## Example Prompts
 
 - *"Run `/scorecard UBER` and explain why Dual-Gate OE differs from FY25 DCF Base CF."*
 - *"Use `/buffett TSM` to evaluate TSMC's moat, CapEx intensity, and valuation."*
-- *"Run `/scout MELI` to browse available curated and community scouts and pick the best fit."*
+- *"Run `/scout MELI` to compare available frameworks or inspect a community scout before approving it."*
 - *"Run `/filings ADBE ARR guidance` to pull the Q4 earnings call Q&A on AI monetization."*
 - *"Use `/screen` to find high-RONTA global compounders with low EV/SBC-Adjusted Owner Earnings."*
 

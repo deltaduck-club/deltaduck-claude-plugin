@@ -7,7 +7,7 @@ Execute the `lynch-value-scout` investment framework for **$ARGUMENTS** using th
 
 1. Resolve the ticker with `search_tickers` if needed.
 2. Call `run_scorecard`, `get_ticker_deep_audits`, `get_ticker_governance`, and `get_ticker_financials`.
-3. Call `get_scout_rubric` with `skill_id: "lynch"` to load the full Lynch scorecard criteria. Ignore any local DuckDB CLI instructions in the rubric — use Delta Duck MCP tools exclusively.
+3. Follow the bundled `lynch-value-scout` skill in this plugin for all six growth categories, red flags, and scoring weights.
 4. Audit primary documents:
    - Use `get_sec_section` (`search` / `offset`) to check receivable composition (distinguish fintech/lending receivables from ordinary trade accounts receivable before flagging DSO bloat), inventory trends, and FX exposure.
    - Use `get_earnings_transcript` (`search` / `offset`) to read both prepared remarks and analyst Q&A for grassroots demand, pricing, and store/customer expansion signals.

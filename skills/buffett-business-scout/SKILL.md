@@ -13,7 +13,6 @@ Execute Warren Buffett's "Perfect Business" framework using verified, USD-normal
    - Use `search_tickers` if the user provides a company name instead of a ticker symbol.
    - Call `run_scorecard` first to inspect upfront **Data Quality & Divergence Warnings**, reconciled valuation/return ratios, side-by-side Owner Earnings / DCF / IV15 reconciliation, 5-year trajectory, top peers, and available SEC filings/transcripts.
    - Call `get_ticker_deep_audits`, `get_ticker_governance`, and `get_ticker_financials` for multi-year statements, Capital Allocation ROIC history, Working Capital cycles, DuPont ROE, Piotroski F-Score, insider trades, and SEC Risk Factor drift.
-   - Call `get_scout_rubric` (`skill_id: "buffett"`) if you need the full detailed factor rubric. Ignore any local CLI or SQL references inside the rubric and rely on Delta Duck MCP tools.
 
 2. **Audit Primary Filings & Earnings Calls**:
    - Use `get_sec_section` with `search` (e.g. `"Liquidity and Capital Resources"`, `"Competition"`, `"Acquisitions"`, `"Risk Factors"`) and `offset` continuation to inspect MD&A and Risk Factors without truncation.

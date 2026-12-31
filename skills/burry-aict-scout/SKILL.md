@@ -14,7 +14,6 @@ Execute the three-pillar **Tragic Algebra ⊥ AICT Moat Tier → Multi-Hurdle IV
    - Call `run_scorecard` for upfront divergence warnings, reconciled ratios, and baseline AICT/IV15 metrics.
    - Call `get_ticker_deep_audits` to inspect the full **AICT / IV15 Deep Model Inputs** (`ΔE` earnings retention, R&D capitalization, 3Y growth share, earned on new money, debt capacity, excess debt PV15, Hybrid IV15, CIP-adjusted IV15, and the complete **AICT Tier Sensitivity Matrix** JSON).
    - Call `get_ticker_governance` and `get_ticker_financials` for multi-year SBC/buyback dilution trends, revenue segments, and SEC Risk Factor drift.
-   - Call `get_scout_rubric` (`skill_id: "aict"`) if you need full methodology reference details (ignore local Python/DuckDB CLI instructions).
 
 2. **Audit AI & Competitive Threat in Primary Documents**:
    - Call `get_sec_section` with `search` (`"AI"`, `"artificial intelligence"`, `"competition"`, `"pricing"`, `"Liquidity"`, `"acquisitions"`) and `offset` on the latest 10-K/10-Q/20-F MD&A and Risk Factors.
